@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Personal Portfolio - Dinh Ngoc Vu" />
+    <title>Dinh Ngoc Vu | Backend Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="container header-content">
+            <img src="assets/avatar.jpg" alt="Avatar" class="avatar" />
+            <div>
+                <h1 class="typing-text" data-text="Dinh Ngoc Vu"></h1>
+                <h2><i class="fa-solid fa-code"></i> Backend Developer</h2>
+                <p class="contact">
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:dinhngocvuit@gmail.com">dinhngocvuit@gmail.com</a> |
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+84962805614">+84 962 805 614</a>
+                </p>
+                <p class="contact">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <a href="https://linkedin.com/in/ngocvuit1997" target="_blank">LinkedIn</a> |
+                    <i class="fa-brands fa-github"></i>
+                    <a href="https://github.com/" target="_blank">GitHub</a>
+                </p>
+                <div class="button-group">
+                    <button id="download-cv"><i class="fa-solid fa-file-pdf"></i> Download CV</button>
+                    <button id="theme-toggle"><i class="fa-solid fa-moon"></i> Dark Mode</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav id="navbar">
+        <ul>
+            <li><a href="#summary">Summary</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== SUMMARY ===== -->
+    <section id="summary" class="container section hidden">
+        <h2><i class="fa-solid fa-user"></i> Summary</h2>
+        <p>
+            Innovative Backend Developer with over 3 years of experience in building secure,
+            scalable, and high-performance financial applications in the banking industry.
+            Passionate about writing clean, maintainable, and well-tested code following
+            industry best practices.
+        </p>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="container section hidden">
+        <h2><i class="fa-solid fa-laptop-code"></i> Technical Skills</h2>
+        <div class="skills-grid">
+            <div><i class="fa-brands fa-java"></i> <strong>Languages:</strong> Java, JavaScript, C</div>
+            <div><i class="fa-solid fa-code"></i> <strong>Frameworks:</strong> Spring Boot, Spring MVC</div>
+            <div><i class="fa-brands fa-react"></i> <strong>Frontend:</strong> ReactJS, Bootstrap, SASS</div>
+            <div><i class="fa-solid fa-database"></i> <strong>Databases:</strong> Oracle, MySQL</div>
+            <div><i class="fa-solid fa-wrench"></i> <strong>Tools:</strong> Git, SVN, Postman, IntelliJ</div>
+            <div><i class="fa-solid fa-desktop"></i> <strong>OS:</strong> Windows, Ubuntu, CentOS</div>
+        </div>
+    </section>
+
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="container section hidden">
+        <h2><i class="fa-solid fa-briefcase"></i> Professional Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3><i class="fa-solid fa-building"></i> Shinhan DS Vietnam</h3>
+                <p><em>Software Developer | May 2021 – Present</em></p>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> Developed Online Disbursement application with e-contract integration.</li>
+                    <li><i class="fa-solid fa-check"></i> Designed UI screens, optimized SQL queries, and maintained backend services.</li>
+                    <li><i class="fa-solid fa-check"></i> Built Overseas Transfer services for Mobile & Internet Banking.</li>
+                    <li><i class="fa-solid fa-check"></i> Enhanced SOL 3.0 Mobile Banking app used by 2M+ customers.</li>
+                    <li><i class="fa-solid fa-check"></i> Participated in Aither internal web app project, managing 100B+ VND revenue.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="container section show">
+        <h2><i class="fa-solid fa-diagram-project"></i> Personal Projects</h2>
+
+        <div class="project-card">
+            <div class="project-header">
+                <h3><i class="fa-solid fa-mug-hot"></i> Coffee Shop Web App</h3>
+                <p>
+                    A full-stack web application to manage a café business, featuring a modern
+                    React frontend and a Java microservices backend.
+                </p>
+            </div>
+
+            <div class="project-content">
+                <div class="project-item">
+                    <i class="fa-brands fa-react icon frontend-icon"></i>
+                    <div>
+                        <strong>Frontend:</strong> Built with <b>Create React App</b> using
+                        <b>ReactJS + TypeScript + CSS</b>. Designed a responsive, component-driven UI
+                        for managing products, orders, and customers.
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <i class="fa-solid fa-server icon backend-icon"></i>
+                    <div>
+                        <strong>Backend:</strong> Implemented with <b>Java Microservices</b>, including
+                        <b>API Gateway</b>, <b>Discovery Service</b>, <b>Chat Service</b>, and <b>Search Service</b>.
+                        Integrated with <b>Docker Compose</b> for easy deployment and scalability.
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <i class="fa-solid fa-database icon database-icon"></i>
+                    <div>
+                        <strong>Database:</strong> MySQL & Elasticsearch for efficient data storage and search.
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-buttons">
+                <a href="https://github.com/Ngocvu05/restaurant_frontend" target="_blank" class="btn frontend-btn">
+                    <i class="fa-solid fa-code"></i> View Frontend
+                </a>
+                <a href="https://github.com/Ngocvu05/restaurant_backend" target="_blank" class="btn backend-btn">
+                    <i class="fa-solid fa-gear"></i> View Backend
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education" class="container section hidden">
+        <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        <p><strong>University of Agriculture and Forestry</strong></p>
+        <p><i class="fa-solid fa-book"></i> Bachelor in Information Technology</p>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="container section hidden">
+        <h2><i class="fa-solid fa-address-book"></i> Contact</h2>
+        <p><i class="fa-solid fa-envelope"></i> Email: <a href="mailto:dinhngocvuit@gmail.com">dinhngocvuit@gmail.com</a></p>
+        <p><i class="fa-solid fa-phone"></i> Phone: <a href="tel:+84962805614">+84 962 805 614</a></p>
+        <p><i class="fa-brands fa-linkedin"></i> LinkedIn: <a href="https://linkedin.com/in/ngocvuit1997" target="_blank">linkedin.com/in/ngocvuit1997</a></p>
+        <p><i class="fa-brands fa-github"></i> GitHub: <a href="https://github.com/Ngocvu05" target="_blank">github.com/Ngocvu05</a></p>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Dinh Ngoc Vu | All Rights Reserved</p>
+            <button id="scroll-top">↑ Back to Top</button>
+        </div>
+    </footer>
+</body>
+</html>
